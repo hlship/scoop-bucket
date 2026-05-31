@@ -1,5 +1,5 @@
 {
-    "version": "2.0-beta-16",
+    "version": "2.0-beta-17",
     "description": "Assist building projects for the Dialog programming language",
     "homepage": "https://github.com/hlship/dialog-tool",
     "license": "Apache-2.0",
@@ -9,8 +9,8 @@
         "Dialog compiler": ["dialog-if"],
         "Å-machine compiler": ["aamachine"]
     },
-    "url": "https://github.com/hlship/dialog-tool/releases/download/2.0-beta-16/dialog-tool-2.0-beta-16.zip",
-    "hash": "689f99a4a2ee81b303941ddd4a5caec989b2485a9989cdb1fbfef4903e810a03",
+    "url": "https://github.com/hlship/dialog-tool/releases/download/2.0-beta-17/dialog-tool-2.0-beta-17.zip",
+    "hash": "e0ab4af3e2b41aad3e0faa088ec801bbe785f037fafa0601d9480681489ea789",
     "extract_dir": "",
     "bin": "dgt.cmd",
     "checkver": "github",
