@@ -1,13 +1,13 @@
 {
-    "version": "0.1-beta-3",
+    "version": "0.1-beta-4",
     "description": "Interactive dependency explorer for Clojure and JVM projects",
     "homepage": "https://github.com/hlship/dexter",
     "license": "Apache-2.0",
     "suggest": {
         "JDK": ["java/temurin-lts-jdk"]
     },
-    "url": "https://github.com/hlship/dexter/releases/download/0.1-beta-3/dexter-0.1-beta-3.zip",
-    "hash": "f379bcb6c686a4594324aef88d44dad065dcefc613afd13c096d85184bd1480f",
+    "url": "https://github.com/hlship/dexter/releases/download/0.1-beta-4/dexter-0.1-beta-4.zip",
+    "hash": "8fcf6b1207b0f3a12fc637c6b360c676a1351136f73d940038266f9547ec50e8",
     "extract_dir": "",
     "bin": "dexter.cmd",
     "checkver": "github",
